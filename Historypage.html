@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History of F1</title>
+    <link rel="stylesheet" href="styles/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Staatliches&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rubik&family=Special+Elite&family=Staatliches&display=swap" rel="stylesheet">
+<style>
+ main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+  background-color: #ffffff; 
+  color: #000000;
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 10px; 
+}
+
+body.dark-mode main {
+  background-color: #121212; 
+  color: #ffffff;
+}
+
+
+section ul {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  list-style: none;
+  color: #000;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode section ul {
+  background-color: #1e1e1e; 
+  color: #eee;              
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.05);
+}
+
+section ul li {
+  padding: 12px 0;
+  border-bottom: 1px solid #eee; 
+  line-height: 1.6;
+  transition: border-color 0.3s;
+}
+
+body.dark-mode section ul li {
+  border-bottom: 1px solid #444; 
+}
+
+section ul li:last-child {
+  border-bottom: none;
+}
+
+
+    .image-container {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .image-container img {
+      max-width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+    
+  </style>
+</head>
+
+    <header>
+           <div class="header-container">
+        <img src="images/f1logo.jpg" alt="Formula 1 Logo" class="logo">
+        <h1>History </h1><br>
+    </div>
+           </header>
+
+        <nav>
+            <ul>
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="Teams&Drivers.html">Teams & Drivers</a></li>
+                <li><a href="Racepage.html">Next Race</a></li>
+                <li><a href="Historypage.html" class="active">History</a></li>
+                <li><a href="Contactpage.html">Contact Us</a></li>
+            </ul>
+        <button id="menuBtn" class="menu-btn">☰ </button>
+    </nav>
+
+
+    <div id="sideMenu" class="side-menu">
+        <button id="closeMenu">&times;</button>
+<div class="containerD">
+    <h1>Dark/Light Mode</h1>
+    <label class="switch">
+      <input type="checkbox" id="modeToggle">
+      <span class="slider round"></span>
+    </label>
+  </div>
+
+        <h2>Login</h2>
+        <input type="text" placeholder="Username" id="loginUser"><br>
+        <input type="password" placeholder="Password" id="loginPass"><br>
+        <button onclick="login()">Login</button>
+
+        <hr>
+
+        <a href="create-account.html">
+            <button>Create Account</button>
+        </a>
+    </div>
+
+
+<body>
+
+    <main>
+
+        <section class="content-section">
+            <h2>Evolution of Formula 1</h2>
+            <ul>
+        <li><strong>1950:</strong> Formula 1 officially begins with the first World Championship race at Silverstone. Alfa Romeo dominates early.</li>
+        <li><strong>1950s–1960s:</strong> Legends like Juan Manuel Fangio and Jim Clark rise. Ferrari and Lotus become key teams.</li>
+        <li><strong>1970s:</strong> Increased focus on safety. Drivers like Niki Lauda and James Hunt define the era. Sponsorship and TV coverage grow.</li>
+        <li><strong>1980s:</strong> Turbo engines dominate. Senna vs Prost rivalry intensifies. McLaren and Williams rise to power.</li>
+        <li><strong>1990s:</strong> Michael Schumacher becomes dominant. Rise of electronics in cars. Global expansion of F1 continues.</li>
+        <li><strong>2000s:</strong> Ferrari-Schumacher era. Rule changes and new teams add competition. Major safety improvements.</li>
+        <li><strong>2010s:</strong> Red Bull and Sebastian Vettel dominate early. Mercedes and Lewis Hamilton take over from 2014 with hybrid era.</li>
+        <li><strong>2020s:</strong> Hamilton equals Schumacher's 7 titles. Max Verstappen emerges as a top rival. F1's popularity surges thanks to <em>Drive to Survive</em>.</li>
+    </ul>
+        </section>
+
+<section class="image-container">
+    <img src="images/sch.jpg" alt="Formula 1 Race">
+</section>
+
+    </main>
+    <footer>
+        <p>&copy; 2025 Formula 1 Website | All Rights Reserved</p>
+    </footer>
+<script src="scripts/menu-slideshow.js"></script>
+<script src="scripts/DL.js"></script>
+</body>
+</html>

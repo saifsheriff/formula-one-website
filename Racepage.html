@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Races & Circuits</title>
+  <link rel="stylesheet" href="styles/style.css" />
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Staatliches&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rubik&family=Special+Elite&family=Staatliches&display=swap" rel="stylesheet">
+
+<style>
+main {
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+  h3 {
+      font-weight: bold;
+      color: red;
+    }
+</style>
+</head>
+
+  <header>
+    <div class="header-container">
+      <img src="images/f1logo.jpg" alt="Formula 1 Logo" class="logo">
+      <h1>Next Race</h1><br>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="homepage.html">Home</a></li>
+      <li><a href="Teams&Drivers.html">Teams & Drivers</a></li>
+      <li><a href="Racepage.html" class="active">Next Race</a></li>
+      <li><a href="Historypage.html">History</a></li>
+      <li><a href="Contactpage.html">Contact Us</a></li>
+    </ul>
+ <button id="menuBtn" class="menu-btn">☰ </button>
+    </nav>
+
+
+    <div id="sideMenu" class="side-menu">
+        <button id="closeMenu">&times;</button>
+<div class="containerD">
+    <h1>Dark/Light Mode</h1>
+    <label class="switch">
+      <input type="checkbox" id="modeToggle">
+      <span class="slider round"></span>
+    </label>
+  </div>
+
+        <h2>Login</h2>
+        <input type="text" placeholder="Username" id="loginUser"><br>
+        <input type="password" placeholder="Password" id="loginPass"><br>
+        <button onclick="login()">Login</button>
+
+        <hr>
+
+        <a href="create-account.html">
+            <button>Create Account</button>
+        </a>
+    </div>
+
+
+<body>
+  <main>
+  
+
+    <div class="schedule-container">
+      <h3>Saudi Arabian GP</h3>
+      <div class="event">
+        <div class="date">20 APR</div>
+        <div class="time">Race: 19:00</div>
+      </div>
+      <div class="event">
+        <div class="date">20 APR</div>
+        <div class="time">Qualifying</div>
+      </div>
+      <div class="event">
+        <div class="date">19 APR</div>
+        <div class="time">Practice 3: 15:30 - 16:30</div>
+      </div>
+      <div class="event">
+        <div class="date">18 APR</div>
+        <div class="time">Practice 1: 15:30 - 16:30</div>
+      </div>
+    </div>
+</div>
+
+    <section class="image-container">
+      <a href="https://www.formula1.com/en/racing/2025/saudi-arabia">
+        <img src="images/jedda.jpg" alt="gp 1">
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Formula 1 Website | All Rights Reserved</p>
+  </footer>
+<script src="scripts/menu-slideshow.js"></script>
+<script src="scripts/DL.js"></script>
+</body>
+</html>

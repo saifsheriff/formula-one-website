@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formula 1</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Staatliches&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik&family=Special+Elite&family=Staatliches&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <img src="images/f1logo.jpg" alt="Formula 1 Logo" class="logo">
+    </div>  
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="homepage.html"class="active">Home</a></li>
+      <li><a href="Teams&Drivers.html">Teams & Drivers</a></li>
+      <li><a href="Racepage.html">Next Race</a></li>
+      <li><a href="Historypage.html">History</a></li>
+      <li><a href="Contactpage.html">Contact Us</a></li>
+    </ul>
+     <button id="menuBtn" class="menu-btn">☰ </button>
+    </nav>
+
+
+    <div id="sideMenu" class="side-menu">
+        <button id="closeMenu">&times;</button>
+<div class="containerD">
+    <h1>Dark/Light Mode</h1>
+    <label class="switch">
+      <input type="checkbox" id="modeToggle">
+      <span class="slider round"></span>
+    </label>
+  </div>
+
+        <h2>Login</h2>
+        <input type="text" placeholder="Username" id="loginUser"><br>
+        <input type="password" placeholder="Password" id="loginPass"><br>
+        <button onclick="login()">Login</button>
+
+        <hr>
+
+        <a href="create-account.html">
+            <button>Create Account</button>
+        </a>
+    </div>
+
+  <main>
+    <div class="card">
+      <div style="display: flex; gap: 60px; flex-wrap: wrap; justify-content: center;">
+        <img src="images/Las Vegas.jpg" alt="F1 Car 1" style="width: 60%; border-radius: 20px;">
+        <div class="card1">
+          <a href="https://youtu.be/bFXLP487kXo?si=yqHVBc3ztsU65vMX">
+            <img src="images/bahr.jpg" alt="Race Image">
+          </a>
+          <div class="card-content">
+            <div class="feature">Feature</div>
+            <div class="title">What the teams said – Race day in Bahrain</div>
+          </div>
+        </div>
+      </div> 
+    <section class="content-section">
+            <h2>About Formula 1</h2>
+            <p>Formula 1 is the premier international auto racing sport, featuring the fastest cars and the most skilled drivers. With a history spanning over 70 years, it represents the pinnacle of motorsport engineering, strategy, and adrenaline-pumping action.</p>
+
+<br><br>
+
+      <section class="content-section">
+            <h2>Current Season Highlights</h2>
+            <ul>
+                <li>Red Bull continues to dominate with Max Verstappen leading the standings.</li>
+                <li>Ferrari shows strong performance with Charles Leclerc chasing podiums.</li>
+                <li>Rookie driver Oliver Bearman made an impressive debut with a top-10 finish.</li>
+                <li>The Las Vegas Grand Prix returned with a spectacular night race.</li>
+            </ul>
+        </section>
+<br><br>
+        <section class="content-section">
+            <h2>Legendary Drivers</h2>
+            <p>Over the decades, Formula 1 has seen iconic drivers such as:</p>
+            <ul>
+                <li><strong>Michael Schumacher</strong> – 7-time World Champion and Ferrari legend.</li>
+                <li><strong>Lewis Hamilton</strong> – Tied for the most championships, known for his dominance with Mercedes.</li>
+                <li><strong>Ayrton Senna</strong> – Renowned for his passion, talent, and tragic legacy.</li>
+                <li><strong>Niki Lauda</strong> – A three-time champion who made a miraculous comeback after a life-threatening crash.</li>
+            </ul>
+        </section>
+<br>
+<div id="slideshow-container">
+		<div>
+			<img src="images/1.jpg" style="width:100%" id="slideshow">
+		</div>
+		<a class="prev" onclick="prev()">&#10094;</a>
+		<a class="next" onclick="next()">&#10095;</a>
+	</div>
+
+<br><br>
+
+        <section class="content-section">
+            <h2>Why Watch Formula 1?</h2>
+            <p>Formula 1 is more than just a sport – it’s a spectacle of speed, technology, and human excellence. Here's why fans love it:</p>
+            <ol>
+                <li>Close wheel-to-wheel racing and overtakes at over 300 km/h.</li>
+                <li>Strategic battles between teams using tire and pit strategies.</li>
+                <li>Global circuits from Monaco to Suzuka, each offering unique challenges.</li>
+                <li>Innovation-driven – F1 pushes the limits of automotive engineering.</li>
+            </ol>
+        </section>
+</div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Formula 1 Website | All Rights Reserved</p>
+    </footer>
+<script src="scripts/menu-slideshow.js"></script>
+<script src="scripts/DL.js"></script>
+
+</body>
+</html>

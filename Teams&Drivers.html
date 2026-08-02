@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Teams & Drivers - Formula 1</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Staatliches&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik&family=Special+Elite&family=Staatliches&display=swap" rel="stylesheet">
+
+  <style>
+  .container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 10px;
+  }
+
+  .card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    padding: 12px;
+    width: 200px;
+    color: #000;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  }
+
+  .card img {
+    width: 100%;
+    border-radius: 10px;
+    height: 220px;
+    object-fit: cover;
+  }
+
+  .card h3, .card p {
+    margin: 8px 0 4px;
+    font-size: 14px;
+  }
+
+.car-img {
+  width: 400px;
+  border: 6px solid white; /* Clean frame look */
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.car-img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 20px 6px rgba(255, 255, 255, 0.3);
+  border-color: #fff;
+}
+
+body.dark-mode h2 {
+  color: #ffffff;
+}
+</style>
+</head>
+
+
+
+<body>
+  <header>
+    <div class="header-container">
+      <img src="images/f1logo.jpg" alt="Formula 1 Logo" class="logo">
+      <h1>Teams & Drivers</h1><br>
+    </div>
+  </header>
+  <nav>
+    <ul>
+      <li><a href="homepage.html">Home</a></li>
+      <li><a href="Teams&Drivers.html" class="active">Teams & Drivers</a></li>
+       <li><a href="Racepage.html">Next Race</a></li>
+      <li><a href="Historypage.html">History</a></li>
+      <li><a href="Contactpage.html">Contact Us</a></li>
+    </ul>
+     <button id="menuBtn" class="menu-btn">☰ </button>
+    </nav>
+
+    <div id="sideMenu" class="side-menu">
+        <button id="closeMenu">&times;</button>
+<div class="containerD">
+    <h1>Dark/Light Mode</h1>
+    <label class="switch">
+      <input type="checkbox" id="modeToggle">
+      <span class="slider round"></span>
+    </label>
+  </div>
+
+        <h2>Login</h2>
+        <input type="text" placeholder="Username" id="loginUser"><br>
+        <input type="password" placeholder="Password" id="loginPass"><br>
+        <button onclick="login()">Login</button>
+
+        <hr>
+
+        <a href="create-account.html">
+            <button>Create Account</button>
+        </a>
+    </div>
+
+  <main class="main-content container">
+    <header class="grid-header">
+      <h2>F1 2025 Grid</h2>
+    </header>
+<h2 class="team-name">Red Bull Racing</h2>
+    <div class="team redbull">
+  <div class="card">
+<a href="https://www.formula1.com/en/drivers/max-verstappen" target="_blank">
+    <img src="images/max.jpg" alt="Max Verstappen"> </a>
+    <h3>#1 Max Verstappen</h3>
+  </div>
+  <div class="card">
+<a href="https://www.formula1.com/en/drivers/yuki-tsunoda" target="_blank">
+    <img src="images/tsu.jpg" alt="Yuki Tsunoda"> </a>
+    <h3>#22 Yuki Tsunoda</h3>
+  </div>
+  <img class="car-img" src="images/redbull car.jpg" alt="Red Bull Car">
+</div>
+
+  <h2 class="team-name">Ferrari</h2>
+
+   <div class="team ferrari">
+  <div class="card">
+<a href="https://www.formula1.com/en/drivers/charles-leclerc" target="_blank"> 
+    <img src="images/lec.jpg" alt="Charles Leclerc"></a>
+
+    <h3>#16 Charles Leclerc</h3>
+  </div>
+  <div class="card">
+<a href="https://www.formula1.com/en/drivers/lewis-hamilton" target="_blank">
+    <img src="images/ham.jpg" alt="Lewis Hamilton"></a>
+    <h3>#44 Lewis Hamilton</h3>
+  </div>
+  <img class="car-img" src="images/fcar.jpg" alt="Ferrari Car">
+</div>
+
+
+<h2 class="team-name">Mercedes</h2>
+   <div class="team mercedes">
+      <div class="card">
+<a href="https://www.formula1.com/en/drivers/george-russell" target="_blank">
+        <img src="images/geo.jpg" alt="George Russell"></a>
+        <h3>#63 George Russell</h3>
+      </div>
+      <div class="card">
+<a href="https://www.formula1.com/en/drivers/kimi-antonelli" target="_blank">
+        <img src="images/ant.jpg" alt="Andrea Kimi Antonelli"></a>
+        <h3>#12 Andrea Kimi Antonelli</h3>
+      </div>
+      <img class="car-img" src="images/mer car.jpg" alt="Mercedes Car">
+    </div>
+
+<h2 class="team-name">McLaren</h2>
+
+    <div class="team mclaren">
+      <div class="card">
+<a href="https://www.formula1.com/en/drivers/lando-norris" target="_blank">
+        <img src="images/nor.jpg" alt="Lando Norris"></a>
+        <h3>#4 Lando Norris</h3>
+      </div>
+      <div class="card">
+<a href="https://www.formula1.com/en/drivers/oscar-piastri" target="_blank">
+        <img src="images/pia.jpg" alt="Oscar Piastri"></a>
+        <h3>#81 Oscar Piastri</h3>
+      </div>
+      <img class="car-img" src="images/mcl car.jpg" alt="McLaren Car">
+    </div>
+
+<h2 class="team-name">Aston Martin</h2>
+
+    <div class="team aston">
+      <div class="card">
+<a href="https://www.formula1.com/en/drivers/fernando-alonso" target="_blank">
+        <img src="images/alo.jpg" alt="Fernando Alonso"></a>
+        <h3>#14 Fernando Alonso</h3>
+      </div>
+      <div class="card">
+<a href="https://www.formula1.com/en/drivers/lance-stroll" target="_blank">
+        <img src="images/str.jpg" alt="Lance Stroll"></a>
+        <h3>#18 Lance Stroll</h3>
+      </div>
+      <img class="car-img" src="images/ast car.jpg" alt="Aston Martin Car">
+    </div>
+
+
+<h2 class="team-name">Alpine</h2>
+
+    <div class="team alpine">
+      <div class="card">
+<a href="https://www.formula1.com/en/drivers/pierre-gasly" target="_blank">
+        <img src="images/gas.jpg" alt="Pierre Gasly"></a>
+        <h3>#10 Pierre Gasly</h3>
+      </div>
+      <div class="card">
+<a href="https://www.formula1.com/en/drivers/jack-doohan" target="_blank">
+        <img src="images/doo.jpg" alt="Jack Doohan"></a>
+        <h3>#7 Jack Doohan</h3>
+      </div>
+      <img class="car-img" src="images/alp car.jpg" alt="Alpine Car">
+    </div>
+
+   <h2 class="team-name">Williams</h2>
+
+    <div class="team williams">
+      <div class="card">
+<a href="https://www.formula1.com/en/drivers/alexander-albon" target="_blank">
+        <img src="images/alb.jpg" alt="Alex Albon"></a>
+        <h3>#23 Alex Albon</h3>
+      </div>
+      <div class="card">
+<a href="https://www.formula1.com/en/drivers/carlos-sainz" target="_blank">
+        <img src="images/sai.jpg" alt="Carlos Sainz"></a>
+        <h3>#55 Carlos Sainz</h3>
+      </div>
+      <img class="car-img" src="images/wail car.jpg" alt="Williams Car">
+    </div>
+
+
+  <h2 class="team-name">Haas</h2>
+    <div class="team haas">
+      <div class="card">
+<a href="https://www.formula1.com/en/drivers/esteban-ocon" target="_blank">
+        <img src="images/oco.jpg" alt="Esteban Ocon"></a>
+        <h3>#31 Esteban Ocon</h3>
+      </div>
+      <div class="card">
+<a href="https://www.formula1.com/en/drivers/oliver-bearman" target="_blank">
+        <img src="images/oli.jpg" alt="Oliver Bearman"></a>
+        <h3>#87 Oliver Bearman</h3>
+      </div>
+      <img class="car-img" src="images/haas car.jpg" alt="Haas Car">
+    </div>
+
+
+<h2 class="team-name">VCARB</h2>
+    <div class="team rb">
+      <div class="card">
+<a href="https://www.formula1.com/en/drivers/liam-lawson" target="_blank">
+        <img src="images/law.jpg" alt="Liam Lawson"></a>
+        <h3>#30 Liam Lawson</h3>
+      </div>
+      <div class="card">
+<a href="https://www.formula1.com/en/drivers/isack-hadjar" target="_blank">
+        <img src="images/had.jpg" alt="Isack Hadjar"></a>
+        <h3>#6 Isack Hadjar</h3>
+      </div>
+      <img class="car-img" src="images/rb car.jpg" alt="RB Car">
+    </div>
+
+    <h2 class="team-name">Kick Sauber</h2>
+
+    <div class="team sauber">
+      <div class="card">
+<a href="https://www.formula1.com/en/drivers/nico-hulkenberg" target="_blank">
+        <img src="images/hlk.jpg" alt="Nico Hülkenberg"></a>
+        <h3>#27 Nico Hülkenberg</h3>
+      </div>
+      <div class="card">
+<a href="https://www.formula1.com/en/drivers/gabriel-bortoleto" target="_blank">
+        <img src="images/bor.jpg" alt="Gabriel Bortoleto"></a>
+        <h3>#5 Gabriel Bortoleto</h3>
+      </div>
+      <img class="car-img" src="images/kick car.jpg" alt="Kick Sauber Car">
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Formula 1 Website | All Rights Reserved</p>
+  </footer>
+<script src="scripts/menu-slideshow.js"></script>
+<script src="scripts/DL.js"></script>
+</body>
+</html>

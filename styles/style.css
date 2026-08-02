@@ -1,0 +1,757 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    transition: background-color 0.5s ease-in-out;
+    font-family: 'Rubik', sans-serif;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+    background-color: #ff1e00;
+    color: white;
+    padding: 4px 0;
+    text-align: center;
+    transition: background-color 0.5s ease-in-out;
+    font-family: 'Staatliches', cursive;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+nav {
+    background: #333;
+    position: center;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    font-family: 'Staatliches', cursive;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+nav ul li {
+    margin: 0;
+    position: relative;
+    flex: 1;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 18px 15px;
+    display: block;
+    transition: all 0.3s ease;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+}
+
+nav ul li a:hover {
+    background: rgba(255, 30, 0, 0.8);
+    color: white;
+}
+
+nav ul li a.active {
+    background-color: #ff1e00;
+    color: white;
+    position: relative;
+}
+
+nav ul li a.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-bottom: 8px solid #f4f4f4;
+}
+
+body.dark-mode nav ul li a.active::after {
+    border-bottom: 8px solid #121212;
+}
+
+.menu-btn {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    background-color: #333;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    z-index: 1001;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.menu-btn:hover {
+    background-color: #ff1e00;
+    transform: translateY(-2px);
+}
+
+main {
+    padding: 30px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+section {
+    background: white;
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    transition: box-shadow 0.3s ease-in-out;
+}
+
+section:hover {
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    color: #ff1e00;
+    margin-top: 0;
+}
+
+section ul, section ol {
+    text-align: left;
+    margin-left: 30px;
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+
+    label {
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+form {
+  background-color: #ffffff;
+ display: flex;
+      flex-direction: column;
+  color: #000000;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode form {
+  background-color: #1e1e1e;
+  color: #ffffff;
+  box-shadow: 0 2px 10px rgba(255, 255, 255, 0.05);
+}
+
+form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #f9f9f9;
+  color: #000000;
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+body.dark-mode form input,
+body.dark-mode form textarea {
+  background-color: #2c2c2c;
+  color: #ffffff;
+  border-color: #444;
+}
+
+form button {
+  background-color:red;
+  color: #ffffff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+form button:hover {
+  background-color: #0056b3;
+}
+
+
+
+.image-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    padding: 30px;
+    background-color: #fff;
+    transition: background-color 0.3s ease;
+}
+
+body.dark-mode .image-container {
+    background-color: #121212; 
+}
+
+.image-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    margin: 20px;
+}
+
+body.dark-mode .image-container img {
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.15);
+}
+
+
+.image-container img:hover {
+    transform: scale(1.05);
+}
+
+a:hover {
+	color: white;
+	font-size: 20px;
+	transition: 0.5s;
+}
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding-bottom: 10px;
+}
+
+.logo {
+    height: 60px;
+    width: auto;
+}
+    .header-container h1 {
+        font-size: 1.8rem;
+    }
+
+    .logo {
+        height: 45px;
+    }
+
+.card {
+	background: #fcf6eb;
+	border-radius: 10px;
+	padding: 20px;
+	margin-top: 10px;
+	transition: 0.5s;
+}
+body.dark-mode .card {
+  background: #2a2a2a;
+  color: #ffffff;      
+}
+
+.card img {
+	border-radius: 2px;
+	width: 100%;
+}
+.schedule-container {
+  background-color: #ffffff;   color: #000000;            
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-top: 20px;
+  transition: background-color 0.3s, color 0.3s, box-shadow 0.3s;
+}
+
+body.dark-mode .schedule-container {
+  background-color: #1e1e1e; 
+  color: #ffffff;            
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.05);
+}
+
+.event {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+  transition: border-color 0.3s;
+}
+
+body.dark-mode .event {
+  border-bottom: 1px solid #444;
+}
+
+.date,
+.time {
+  font-size: 14px;
+  color: inherit; 
+}
+
+    .time {
+      color: #666;
+    }
+
+    .image-container {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .image-container img {
+      max-width: 80%;
+      height: auto;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+    footer {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+    }
+    .logo-card {
+      grid-column: span 2;
+      text-align: center;
+      padding: 10px;
+      border: 2px solid #ccc;
+      border-radius: 12px;
+      background-color: #f5f5f5;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .logo-card img {
+      width: 250px;
+      height: auto;
+    }
+.grid-header {
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+.grid-header h2 {
+  display: inline-block;
+  font-size: 28px;
+  color: white;
+  font-weight: bold;
+  vertical-align: middle;
+  margin: 0;
+}
+.section-header {
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+.grid-section h2 {
+  display: inline-block;
+  font-size: 28px;
+  color: white;
+  font-weight: bold;
+  vertical-align: middle;
+  margin: 0;
+}
+
+
+    .card1 {
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      width: 300px;
+      overflow: hidden;
+
+    }
+body.dark-mode .card1 {
+  border: 1px solid #444;      
+  background-color: #1e1e1e;    
+  color: #ffffff;               
+}
+    .card1 img {
+      width: 100%;
+      display: block;
+transition: transform 0.4s ease-in-out;
+    }
+.card1 img:hover {
+    transform: scale(1.05);
+}
+
+
+    .card-content {
+      padding: 10px;
+    }
+    .feature {
+      color: #d00;
+      font-weight: bold;
+      text-transform: uppercase;
+      font-size: 14px;
+    }
+    .title {
+      font-size: 18px;
+      margin-top: 5px;
+    }
+
+.team.mclaren{ 
+background-color: #ff8700; 
+}
+  .team.aston{
+ background-color: #00665e;
+ }
+  .team.alpine { 
+background-color: #0090ff;
+ }
+  .team.williams{ 
+background-color: #002e6d;
+ }
+  .team.haas{ 
+background-color: #b5b5b5; color: #000;
+ }
+  .team.rb{
+ background-color: #07049f;
+ }
+  .team.sauber{ 
+background-color: #1d7d1b; 
+}
+  .team.redbull {
+ background-color: #1e2a78; 
+
+}
+  .team.ferrari{
+ background-color: #c3002f;
+ }
+
+.team.mercedes {
+  background-color: #0d0d0d;
+  color: #00d2be;
+}
+
+  .team {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    margin: 30px auto;
+    padding: 30px 20px;
+    gap: 30px;
+    color: white;
+    transition: transform 0.2s ease;
+  }
+
+  .team:hover {
+    transform: scale(1.01);
+  }
+.team-logo {
+  width: 120px;
+  margin-bottom: 15px;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+  transition: transform 0.3s ease;
+}
+
+.team-logo:hover {
+  transform: scale(1.05);
+}
+
+.team-name {
+  font-family: 'Staatliches', sans-serif;
+  font-size: 28px;
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  color: #222;
+  letter-spacing: 1px;
+}
+.team::before {
+  content: '';
+  position: right;
+  left: 0;
+  top: 90%;
+  transform: translateY(-50%);
+  height: 7px;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.2);
+  z-index: 0;
+}
+
+.team {
+  position: relative;
+  z-index: 1;
+}
+.team.redbull::before {
+  background-color: red;
+}
+
+.team.ferrari::before {
+  background-color: yellow;
+}
+
+.team.mercedes::before {
+  background-color: #67cdf0;
+}
+
+.team.mclaren::before {
+  background-color: black;
+}
+.team.aston::before {
+  background-color: #a3e108;
+}
+
+.team.alpine::before {
+  background-color: #f596c8;
+}
+.team.sauber::before {
+  background-color: black;
+}
+
+.team.williams::before {
+  background-color: #005aff;
+}
+
+.team.haas::before {
+  background-color: #0d0d0d;
+}
+
+.team.rb::before {
+  background-color: #03c923;
+}
+
+.error {
+  color: red;
+  font-size: 0.9em;
+  margin-top: 5px;
+}
+
+body.dark-mode .error {
+  color: #ff6b6b;
+}
+
+#slideshow-container {
+    margin: auto;
+    position: relative;
+    width: 100%;
+    max-width: 680px;    
+    height: 383px;        
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+#slideshow-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 10px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.next {
+    right: 0;
+}
+
+.prev:hover, .next:hover {
+    background-color: black;
+    opacity: 0.8;
+}
+.side-menu {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  top: 0;
+  right: 0;
+  background-color: #1c1c1c;
+  overflow-x: hidden;
+  padding: 60px 25px;
+  transition: 0.3s ease;
+  color: #fff;
+  font-family: 'Rubik', sans-serif;
+  box-shadow: -3px 0 8px rgba(0, 0, 0, 0.4);
+  z-index: 1000;
+  visibility: hidden;
+}
+
+
+.side-menu.active {
+  width: 300px;
+  visibility: visible;
+}
+
+#closeMenu {
+  position: absolute;
+  top: 15px;
+  right: 25px;
+  font-size: 36px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+
+.side-menu h2 {
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.side-menu input[type="text"],
+.side-menu input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+}
+
+.side-menu button {
+  padding: 10px 20px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.side-menu button:hover {
+  background-color: #ff2e2e;
+}
+
+#strengthIndicator {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+#strengthBar {
+  width: 100%;
+  height: 10px;
+  background-color: gray;
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+body {
+  background-color: #fff;
+  color: #000;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+.containerdl {
+  text-align: center;
+  padding: 50px;
+}
+
+.content-section {
+  padding: 30px;
+  margin: 20px;
+  border-radius: 10px;
+  background-color: #f4f4f4;
+  transition: background-color 0.3s;
+}
+
+body.dark-mode .content-section {
+  background-color: #1e1e1e;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+.switch input {
+  display: none;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 34px;
+}
+
+.slider::before {
+  position: absolute;
+  content: "";
+  height: 26px; width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #2196F3;
+}
+
+input:checked + .slider::before {
+  transform: translateX(26px);
+}
+
+/* Media Queries for Responsive Navigation */
+@media screen and (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+  }
+  
+  nav ul li {
+    margin: 0;
+    text-align: center;
+  }
+  
+  nav ul li a {
+    padding: 12px 0;
+  }
+  
+  nav ul li a.active::after {
+    display: none;
+  }
+}

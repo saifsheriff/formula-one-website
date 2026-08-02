@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Formula 1</title>
+  <link rel="stylesheet" href="styles/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Staatliches&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik&family=Special+Elite&family=Staatliches&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Rubik', sans-serif;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background: #fff;
+      border-radius: 8px;
+      padding: 25px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      margin-bottom: 40px;
+    }
+  button {
+      padding: 10px 15px;
+    }
+
+    p {
+      color: #555;
+      line-height: 1.6;
+    }
+
+    button:hover {
+      background-color: #b90000;
+    }
+
+    .error {
+      color: red;
+      font-size: 0.9em;
+      margin-top: 5px;
+    }
+body.dark-mode p {
+  color: #dddddd; 
+}
+
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <img src="images/f1logo.jpg" alt="Formula 1 Logo" class="logo">
+      <h1>Welcome to Formula 1 </h1><br>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="homepage.html">Home</a></li>
+      <li><a href="Teams&Drivers.html">Teams & Drivers</a></li>
+      <li><a href="Racepage.html">Next Race</a></li>
+      <li><a href="Historypage.html">History</a></li>
+      <li><a href="Contactpage.html" class="active">Contact Us</a></li>
+    </ul>
+  <button id="menuBtn" class="menu-btn">☰ </button>
+    </nav>
+
+
+     <div id="sideMenu" class="side-menu">
+        <button id="closeMenu">&times;</button>
+<div class="containerD">
+    <h1>Dark/Light Mode</h1>
+    <label class="switch">
+      <input type="checkbox" id="modeToggle">
+      <span class="slider round"></span>
+    </label>
+  </div>
+
+
+
+        <h2>Login</h2>
+        <input type="text" placeholder="Username" id="loginUser"><br>
+        <input type="password" placeholder="Password" id="loginPass"><br>
+        <button onclick="login()">Login</button>
+
+        <hr>
+
+        <a href="create-account.html">
+            <button>Create Account</button>
+        </a>
+    </div>
+
+<body>
+  <main>
+   <section class="content-section">
+      <h2>Welcome to the World of Formula 1</h2>
+      <p>Formula 1 is the pinnacle of motorsport, combining the fastest racing machines with the most talented drivers on the planet. From legendary teams like Ferrari and Mercedes to rising stars like McLaren and Aston Martin, the competition is fierce and thrilling. Whether you're a new fan or a lifelong follower, our site brings you everything from team and driver insights to race schedules and the rich history of the sport.</p>
+      <p>Explore the circuits, learn about the great rivalries, or connect with us to share your passion for speed and precision.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Get in Touch</h2>
+      <form id="contactForm" novalidate>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+        <div id="nameError" class="error"></div>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+        <div id="emailError" class="error"></div>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="6"></textarea>
+        <div id="messageError" class="error"></div>
+<br>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+</body>
+  <footer>
+    <p>&copy; 2025 Formula 1 Website | All Rights Reserved</p>
+  </footer>
+<script src="scripts/menu-slideshow.js"></script>
+<script src="scripts/DL.js"></script> 
+<script src="scripts/form-validation.js"></script>
+</body>
+</html>
